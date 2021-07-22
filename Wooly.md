@@ -1,8 +1,8 @@
-# Wooly
+# Introduction
 
 $WOOLY is the first decentralized, multi-chain sheep coin to be deployed, over several stages, into the Fantom Opera network (Opera), Binance Smart Chain (BSC), and Kucoin Community Chain (KCC) ecosystems. The $WOOLY token serves as an excellent addition to any DeFi portfolio because our tokenomics effectively create automatic staking for token holders while maintaining deflationary pressure on the token supply.
 
-## Tokenomics
+# Tokenomics
 
 - 1 billion supply
 - 50% burned at launch
@@ -13,9 +13,9 @@ $WOOLY is the first decentralized, multi-chain sheep coin to be deployed, over s
 
 Every transaction redistributes a 4% transfer tax along two paths, with half (2%) sent to WOOLY token holders and the other half (2%) sent to the burn address. These mechanics reward WOOLY holders with direct token payments while also decreasing the WOOLY token’s circulating supply.
 
-## Roadmap
+# Roadmap
 
-### 2021–Q3
+## 2021–Q3
 
 - Develop the core team 
 - Launch our website 
@@ -23,7 +23,7 @@ Every transaction redistributes a 4% transfer tax along two paths, with half (2%
 - Hold Opera Presale
 - Expansion onto BSC and KCC with bridge
 
-### 2021–Q4
+## 2021–Q4
 
 - Continue marketing campaigns
 - Conduct a full professional audit
@@ -31,10 +31,10 @@ Every transaction redistributes a 4% transfer tax along two paths, with half (2%
 - Finalize the staking program
 - Continue building partnerships
 
-## How to buy
+# How to buy
 
 *Coming soon.*
 
-## Useful links
+# Useful links
 
 *Coming soon.*
