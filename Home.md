@@ -13,8 +13,8 @@ $WOOLY is the first decentralized, multi-chain **sheep coin** to be deployed, ov
 
 - [x] Develop the core team
 - [x] Launch our [website](https://wooly.finance) 
-- [ ] Build a community marketing program ⬅️
-- [ ] Hold Opera presale
+- [ ] Build a community marketing program
+- [ ] Hold a presale on Opera (Fantom Network)
 - [ ] Expand onto BSC and KCC with bridge
 
 ### 2021–Q4
@@ -35,7 +35,3 @@ $WOOLY is the first decentralized, multi-chain **sheep coin** to be deployed, ov
 - 5% development
 
 Every transaction redistributes a 4% transfer tax along two paths, with half (2%) sent to WOOLY token holders and the other half (2%) sent to the [burn address](https://ftmscan.com/address/0x000000000000000000000000000000000000dead). These mechanics reward WOOLY holders with direct token payments while also decreasing the WOOLY token’s circulating supply, making it a deflationary asset which is a model that's been proven to work well over the long term.
-
-## Useful links
-
-*Coming soon.*
