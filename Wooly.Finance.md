@@ -12,10 +12,10 @@ $WOOLY is the first decentralized, multi-chain **sheep coin** to be deployed, ov
 ## 2021–Q3
 
 - [x] Develop the core team
-- [x] Launch our website 
+- [x] Launch our [website](https://wooly.finance) 
 - [ ] Build a community marketing program ⬅️
-- [ ] Hold Opera Presale
-- [ ] Expansion onto BSC and KCC with bridge
+- [ ] Hold Opera presale
+- [ ] Expand onto BSC and KCC with bridge
 
 ## 2021–Q4
 
