@@ -11,12 +11,12 @@ $WOOLY is the first decentralized, multi-chain sheep coin to be deployed, over s
 
 - 1 billion supply
 - 50% burned at launch
-- 20% initial liquidity (LOCKED)
-- 15% farming rewards (soon!)
-- 10% marketing
-- 5% dev wallet
+- 5% initial liquidity offering
+- 25% farming rewards (soon!)
+- 15% marketing
+- 5% development
 
-Every transaction redistributes a 4% transfer tax along two paths, with half (2%) sent to WOOLY token holders and the other half (2%) sent to the burn address. These mechanics reward WOOLY holders with direct token payments while also decreasing the WOOLY token’s circulating supply.
+Every transaction redistributes a 4% transfer tax along two paths, with half (2%) sent to WOOLY token holders and the other half (2%) sent to the [burn address](https://ftmscan.com/address/0x000000000000000000000000000000000000dead). These mechanics reward WOOLY holders with direct token payments while also decreasing the WOOLY token’s circulating supply.
 
 # Roadmap
 
