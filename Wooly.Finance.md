@@ -2,10 +2,10 @@
 
 $WOOLY is the first decentralized, multi-chain sheep coin to be deployed, over several stages, into the Fantom Opera network (Opera), Binance Smart Chain (BSC), and Kucoin Community Chain (KCC) ecosystems. The $WOOLY token serves as an excellent addition to any DeFi portfolio because our tokenomics effectively create automatic staking for token holders while maintaining deflationary pressure on the token supply.
 
-- Website: https://wooly.finance
-- Telegram: https://t.me/WoolyFinance
-- Discord: https://discord.gg/VkrXrkbSRB
-- Twitter: https://twitter.com/Wooly_Finance
+- Website: [wooly.finance](https://wooly.finance)
+- Telegram: [t.me/WoolyFinance](https://t.me/WoolyFinance)
+- Discord: [discord.gg/VkrXrkbSRB](https://discord.gg/VkrXrkbSRB)
+- Twitter: [@Wooly_Finance](https://twitter.com/Wooly_Finance)
 
 # Tokenomics
 
