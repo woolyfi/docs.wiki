@@ -1,1 +1,0 @@
-![](https://github.com/woolyfi/docs/blob/master/1500x500.jpeg)
